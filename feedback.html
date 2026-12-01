@@ -1,0 +1,191 @@
+<!--
+Student: Antony Jules
+Date: 2026-12-01
+Description: Preview feedback locally or contact Antony Jules through the email link.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Preview feedback locally or contact Antony Jules through the email link."
+   >
+    <title>Feedback and Contact | AI in Education</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/feedback.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="AI in Education home"
+          ><span class="brand-icon" aria-hidden="true">ai</span
+          ><span>AI in Education<small>A student field guide</small></span></a
+        >
+        <nav aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="learning-uses.html">Learning Uses</a></li>
+            <li><a href="study-guide.html">Study Guide</a></li>
+            <li><a href="responsible-ai.html">Responsible AI</a></li>
+            <li><a href="feedback.html" aria-current="page">Feedback</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Feedback</li>
+        </ol>
+      </nav>
+      <header class="page-intro">
+        <p class="eyebrow">YOUR PERSPECTIVE</p>
+        <h1>Help make the guide clearer.</h1>
+        <p class="lead">
+          Try the feedback form, or contact Antony by email with a question or
+          suggestion.
+        </p>
+      </header>
+      <div class="feedback-layout">
+        <section aria-labelledby="form-heading">
+          <h2 id="form-heading">Preview your feedback</h2>
+          <p id="demo-note" class="notice">
+            <strong>Demonstration form:</strong> your entries stay on this page.
+            They are not sent or stored. To contact Antony, use the email link.
+          </p>
+          <form
+            id="feedback-form"
+            action="feedback.html"
+            method="get"
+            aria-describedby="demo-note"
+          >
+            <div class="field">
+              <label for="topic"
+                >Which page are you commenting on?
+                <span>(required)</span></label
+              ><select
+                id="topic"
+                name="topic"
+                required
+                aria-describedby="topic-error"
+              >
+                <option value="">Choose a page</option>
+                <option>Home</option>
+                <option>Learning Uses</option>
+                <option>Study Guide</option>
+                <option>Responsible AI</option>
+                <option>Feedback</option>
+                <option>Site Map</option>
+              </select>
+              <p class="field-error" id="topic-error" hidden></p>
+            </div>
+            <fieldset id="rating-group" aria-describedby="rating-error">
+              <legend>How useful was the guide? <span>(required)</span></legend>
+              <div class="rating-options">
+                <label
+                  ><input type="radio" name="rating" value="1" required> 1
+                  <span>Not useful</span></label
+                ><label><input type="radio" name="rating" value="2"> 2</label
+                ><label><input type="radio" name="rating" value="3"> 3</label
+                ><label><input type="radio" name="rating" value="4"> 4</label
+                ><label
+                  ><input type="radio" name="rating" value="5"> 5
+                  <span>Very useful</span></label
+                >
+              </div>
+              <p class="field-error" id="rating-error" hidden></p>
+            </fieldset>
+            <div class="field">
+              <label for="comment"
+                >What worked well, or what could be clearer?
+                <span>(required)</span></label
+              >
+              <p class="field-hint" id="comment-help">
+                Use 10–1,000 characters. Please leave out personal or sensitive
+                information.
+              </p>
+              <textarea
+                id="comment"
+                name="comment"
+                rows="6"
+                minlength="10"
+                maxlength="1000"
+                required
+                aria-describedby="comment-help comment-error"
+              ></textarea>
+              <p class="field-error" id="comment-error" hidden></p>
+            </div>
+            <div class="actions">
+              <button type="submit" id="preview-button" disabled>
+                Preview feedback</button
+              ><button type="reset" class="button secondary">Clear form</button>
+            </div>
+            <noscript
+              ><p>
+                JavaScript is needed to preview feedback. You can still
+                <a href="mailto:ajule010@fiu.edu">email Antony</a>.
+              </p></noscript
+            >
+          </form>
+          <section
+            class="feedback-result"
+            id="feedback-result"
+            tabindex="-1"
+            aria-labelledby="preview-heading"
+            hidden
+          >
+            <p class="eyebrow">YOUR PREVIEW</p>
+            <h2 id="preview-heading">Ready to review</h2>
+            <p id="preview-meta"></p>
+            <p id="preview-comment"></p>
+            <p>
+              <strong>Nothing has been sent.</strong> You can edit your entries
+              and preview again, or copy your comments into an email.
+            </p>
+          </section>
+        </section>
+        <aside class="contact-panel">
+          <p class="eyebrow">CONTACT</p>
+          <h2>A question for Antony?</h2>
+          <p>
+            Use your email application to send a message. The website does not
+            send one automatically.
+          </p>
+          <a class="contact-email" href="mailto:ajule010@fiu.edu"
+            >ajule010@fiu.edu</a
+          >
+          <hr>
+          <h3>Useful things to include</h3>
+          <ul>
+            <li>The page you were reading.</li>
+            <li>What you expected to find.</li>
+            <li>What was unclear or difficult to use.</li>
+          </ul>
+          <p><a href="sitemap.html">Browse the Site Map →</a></p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a href="index.html" class="footer-title">AI in Education</a>
+          <p>Learn with curiosity. Check with care.</p>
+          <small>&copy; 2026 Antony Jules</small>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a><a href="sitemap.html">Site Map</a
+          ><a href="mailto:ajule010@fiu.edu">Email Antony</a
+          ><a href="responsible-ai.html#sources">Sources &amp; credits</a>
+        </nav>
+        <a class="back-top" href="#top"
+          >Back to top <span aria-hidden="true">↑</span></a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

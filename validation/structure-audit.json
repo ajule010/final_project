@@ -1,0 +1,19 @@
+{
+  "pages": 6,
+  "distinct_content_images": 6,
+  "images": [
+    "images/concept-map.png",
+    "images/learning-desk.png",
+    "images/practice-cards.png",
+    "images/study-loop.png",
+    "images/verify-evidence.png",
+    "images/writing-feedback.png"
+  ],
+  "table_count": 1,
+  "form_count": 1,
+  "video_count": 1,
+  "ordered_lists": 7,
+  "unordered_lists": 12,
+  "header_comments": "all six HTML and shared CSS have Antony Jules, date and description",
+  "errors": []
+}

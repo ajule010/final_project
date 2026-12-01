@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-01",
+  "browser": "Chromium",
+  "results": [
+    {
+      "page": "index.html",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "page": "learning-uses.html",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "page": "study-guide.html",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "page": "responsible-ai.html",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "page": "feedback.html",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "page": "sitemap.html",
+      "width": 320,
+      "status": "pass"
+    },
+    {
+      "page": "index.html",
+      "width": 375,
+      "status": "pass"
+    },
+    {
+      "page": "learning-uses.html",
+      "width": 375,
+      "status": "pass"
+    },
+    {
+      "page": "study-guide.html",
+      "width": 375,
+      "status": "pass"
+    },
+    {
+      "page": "responsible-ai.html",
+      "width": 375,
+      "status": "pass"
+    },
+    {
+      "page": "feedback.html",
+      "width": 375,
+      "status": "pass"
+    },
+    {
+      "page": "sitemap.html",
+      "width": 375,
+      "status": "pass"
+    },
+    {
+      "page": "index.html",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "page": "learning-uses.html",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "page": "study-guide.html",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "page": "responsible-ai.html",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "page": "feedback.html",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "page": "sitemap.html",
+      "width": 768,
+      "status": "pass"
+    },
+    {
+      "page": "index.html",
+      "width": 1280,
+      "status": "pass"
+    },
+    {
+      "page": "learning-uses.html",
+      "width": 1280,
+      "status": "pass"
+    },
+    {
+      "page": "study-guide.html",
+      "width": 1280,
+      "status": "pass"
+    },
+    {
+      "page": "responsible-ai.html",
+      "width": 1280,
+      "status": "pass"
+    },
+    {
+      "page": "feedback.html",
+      "width": 1280,
+      "status": "pass"
+    },
+    {
+      "page": "sitemap.html",
+      "width": 1280,
+      "status": "pass"
+    },
+    {
+      "feature": "Form errors, focus, preview, safe text, editing, reset and no URL submission",
+      "status": "pass"
+    },
+    {
+      "feature": "MP4 loads and plays; English captions with six cues",
+      "duration": 59.958333,
+      "status": "pass"
+    },
+    {
+      "feature": "Expandable sample prompts",
+      "status": "pass"
+    },
+    {
+      "feature": "Keyboard skip link moves focus to main content",
+      "status": "pass"
+    },
+    {
+      "feature": "Navigation and email alternative without JavaScript",
+      "status": "pass"
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "httpErrors": []
+}
